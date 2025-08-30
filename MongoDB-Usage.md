@@ -4,10 +4,20 @@ This guide explains how to use the MongoDB features of the Storage library.
 
 ## 1. Initialization
 
-First, create an instance of the `Mongo` class with your connection string and database name:
+First, create an instance of the `Mongo` class. You can do this in two ways:
+
+### With a Connection String
 
 ```java
-Mongo mongo = new Mongo("mongodb://localhost:27017", "my-database");
+Mongo mongo = new Mongo("mongodb://user:password@localhost:27017/my-database", "my-database");
+mongo.init();
+mongo.start();
+```
+
+### With Credentials
+
+```java
+Mongo mongo = new Mongo("localhost", 27017, "user", "password", "my-database");
 mongo.init();
 mongo.start();
 ```
@@ -35,7 +45,7 @@ public class User {
 }
 ```
 
-## 3. Creating Indexes
+## 3. Creating an Index
 
 You can automatically create indexes for your collections by annotating fields with `@Indexed`.
 

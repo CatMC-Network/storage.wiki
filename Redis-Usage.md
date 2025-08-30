@@ -4,7 +4,17 @@ This guide explains how to use the Redis features of the Storage library, partic
 
 ## 1. Initialization
 
-First, create an instance of the `Redis` class with your server's host and port:
+First, create an instance of the `Redis` class. You can do this in two ways:
+
+### With a URI
+
+```java
+Redis redis = new Redis("redis://user:password@localhost:6379");
+redis.init();
+redis.start();
+```
+
+### With Host and Port
 
 ```java
 Redis redis = new Redis("localhost", 6379);
