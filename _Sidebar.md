@@ -1,5 +1,10 @@
-### [Home](https://github.com/CatMC-Network/storage/wiki)
-
-*   **Usage**
-    *   [MongoDB Usage](https://github.com/CatMC-Network/storage/wiki/MongoDB-Usage)
-    *   [Redis Usage](https://github.com/CatMC-Network/storage/wiki/Redis-Usage)
+*   [Home](Home)
+*   [Storage Documentation](Storage-Documentation)
+    *   [MongoDB](MongoDB)
+    *   [Redis](Redis)
+    *   [PostgreSQL](PostgreSQL)
+    *   [MySQL](MySQL)
+    *   [MariaDB](MariaDB)
+    *   [SQLite](SQLite)
+    *   [YAML](YAML)
+    *   [JSON](JSON)
